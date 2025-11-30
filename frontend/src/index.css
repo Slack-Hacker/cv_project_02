@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Tailwind v4 requires @apply inside @layer */
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+/* Full height layout */
+html, body, #root {
+  height: 100%;
+}
+
+/* Helper class */
+.transition-fast {
+  transition: all 0.18s cubic-bezier(0.2, 0, 0, 1);
+}
